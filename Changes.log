@@ -1,5 +1,9 @@
 NameUpdater: changes log
 
+Version 1.2.1:
+• Updated the method of retrieving of the release version;
+• Support for text versions of profile files has been discontinued
+
 Version 1.2:
 • Added the option to watch the list of matching files without any action;
 • Support for profile version 1 has been discontinued;
